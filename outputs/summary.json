@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-19",
+ "total": 55,
+ "stats": {
+  "raw": 512,
+  "irrelevant_title": 224,
+  "not_entry_level": 196,
+  "not_full_time": 15,
+  "duplicates_merged": 22,
+  "english_friendly_24h": 55,
+  "final": 55,
+  "needs_local_language_ref": 0
+ },
+ "english": 55,
+ "local_ref": 0,
+ "country": "India",
+ "strong": 15,
+ "avg": 55,
+ "by_cat": {
+  "SAP BODS / ETL": 2,
+  "SAP Data Migration": 1,
+  "Master Data Management": 4,
+  "SAP Consulting (other)": 9,
+  "Data Analyst / BI": 37,
+  "SAP Integration": 2
+ },
+ "by_site": {
+  "LinkedIn": 45,
+  "Indeed": 14,
+  "Glassdoor": 0
+ },
+ "top": [
+  {
+   "score": 100,
+   "title": "SAP - BODS - Associate",
+   "company": "PwC Acceleration Center India",
+   "loc": "Kolkata, West Bengal, India",
+   "cat": "SAP BODS / ETL",
+   "lang": "English - no local language required",
+   "skills": "SAP BODS, Data migration, Master data, SAP, Data quality, Data governance, Data integration",
+   "url": "https://www.linkedin.com/jobs/view/4502520417"
+  },
+  {
+   "score": 100,
+   "title": "SAP-BODS-Senior Associate",
+   "company": "PwC Acceleration Center India",
+   "loc": "Hyderabad, Telangana, India",
+   "cat": "SAP BODS / ETL",
+   "lang": "English - no local language required",
+   "skills": "SAP BODS, Data migration, Master data, S/4HANA, LTMC / Migration Cockpit, SAP, SQL, LSMW",
+   "url": "https://www.linkedin.com/jobs/view/4502511686"
+  },
+  {
+   "score": 96,
+   "title": "Data Migration Executive",
+   "company": "Nikunj J Parekh & CO",
+   "loc": "MH, India",
+   "cat": "SAP Data Migration",
+   "lang": "English - no local language required",
+   "skills": "Data migration, Master data, SAP, SQL, Data cleansing, Excel, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=2797d2a7262fb580"
+  },
+  {
+   "score": 90,
+   "title": "Data Quality Analyst",
+   "company": "CUBE",
+   "loc": "Puducherry, Puducherry, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data, ETL, SQL, Data quality, Data governance, Excel, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4460964690"
+  },
+  {
+   "score": 88,
+   "title": "Associate Lead Consultant - S/4 HANA SD Public Cloud",
+   "company": "YASH Technologies",
+   "loc": "TS, India",
+   "cat": "SAP Consulting (other)",
+   "lang": "English - no local language required",
+   "skills": "Data migration, Master data, S/4HANA, LTMC / Migration Cockpit, SAP, Material master",
+   "url": "https://in.indeed.com/viewjob?jk=91a425b92bc7930d"
+  },
+  {
+   "score": 88,
+   "title": "Associate Lead Consultant - S/4 HANA PS Public Cloud",
+   "company": "YASH Technologies",
+   "loc": "TS, India",
+   "cat": "SAP Consulting (other)",
+   "lang": "English - no local language required",
+   "skills": "Data migration, Master data, S/4HANA, LTMC / Migration Cockpit, SAP, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=fbce5383d7563761"
+  },
+  {
+   "score": 87,
+   "title": "Specialist MDM Operation Master Data W&CS",
+   "company": "Orbia Water & Climate Solutions Wavin",
+   "loc": "MH, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data, S/4HANA, SAP, Data quality, ECC, Data cleansing",
+   "url": "https://in.indeed.com/viewjob?jk=aa0fac6ebc703a8a"
+  },
+  {
+   "score": 80,
+   "title": "Data Engineer",
+   "company": "Molex",
+   "loc": "Bengaluru, Karnataka, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "ETL, SAP, SQL, Python, Power BI, Data quality, Excel, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4493884686"
+  },
+  {
+   "score": 79,
+   "title": "Data Analyst",
+   "company": "Cleantech Industry Resources (CIR)",
+   "loc": "Ahmedabad, Gujarat, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "Master data, SQL, Python, Power BI, Data quality, Data cleansing, Excel, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4503973794"
+  },
+  {
+   "score": 76,
+   "title": "Data Engineer",
+   "company": "Flexiple",
+   "loc": "Chennai, Tamil Nadu, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "S/4HANA, ETL, SAP, SQL, Power BI, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4504141100"
+  },
+  {
+   "score": 74,
+   "title": "Senior Associate - Data Engineer",
+   "company": "Macquarie Group",
+   "loc": "Gurugram, Haryana, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "SAP BODS, SQL, Python, Data quality, Data integration, Excel",
+   "url": "https://www.linkedin.com/jobs/view/4502514574"
+  },
+  {
+   "score": 73,
+   "title": "Package Consultant-SAP HANA Master Data Governance",
+   "company": "IBM",
+   "loc": "Greater Kolkata Area",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data, SAP, Data governance",
+   "url": "https://www.linkedin.com/jobs/view/4476409227"
+  },
+  {
+   "score": 71,
+   "title": "SQL Data Analyst",
+   "company": "Quadraflake Consulting Private Limited",
+   "loc": "TN, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "ETL, SQL, Python, Data quality, Data cleansing, Excel, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=d6e48eb448f32544"
+  },
+  {
+   "score": 71,
+   "title": "Data Engineer I",
+   "company": "American Express",
+   "loc": "Chennai, Tamil Nadu, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "ETL, SQL, Python, Data quality, Data governance, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4503954006"
+  },
+  {
+   "score": 71,
+   "title": "Associate Big Data Engineer",
+   "company": "MetLife",
+   "loc": "Hyderabad, Telangana, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "ETL, SQL, Python, Data quality, Data governance, Excel",
+   "url": "https://www.linkedin.com/jobs/view/4504127266"
+  }
+ ]
+}
