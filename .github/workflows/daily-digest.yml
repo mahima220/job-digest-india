@@ -1,0 +1,77 @@
+name: Daily entry-level job digest (India)
+
+on:
+  schedule:
+    # GitHub cron runs in UTC. Both lines fire every day; the guard step below
+    # keeps only the one that equals 08:15 Berlin time (summer: 06:15 UTC, winter: 07:15 UTC).
+    - cron: "15 6 * * *"
+    - cron: "15 7 * * *"
+  workflow_dispatch: {}   # "Run workflow" button for a manual run
+
+permissions:
+  contents: write         # to save state/seen.json and outputs/ back to the repo
+
+concurrency:
+  group: job-digest
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Only run at 08:15 Berlin time
+        id: guard
+        run: |
+          python3 - <<'PY'
+          import os, datetime as dt
+          from zoneinfo import ZoneInfo
+          sched = os.environ.get("SCHED", "")
+          if not sched:
+              ok = True  # manual run
+          else:
+              dst = bool(dt.datetime.now(ZoneInfo("Europe/Berlin")).dst())
+              ok = (sched == "15 6 * * *") == dst
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"run={'true' if ok else 'false'}\n")
+          print("run" if ok else "skip (other daylight-saving slot)")
+          PY
+        env:
+          SCHED: ${{ github.event.schedule }}
+
+      - uses: actions/checkout@v4
+        if: steps.guard.outputs.run == 'true'
+
+      - uses: actions/setup-python@v5
+        if: steps.guard.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        if: steps.guard.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Build digest and email it
+        if: steps.guard.outputs.run == 'true'
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+        run: python run.py
+
+      - name: Save history and no-repeat record
+        if: steps.guard.outputs.run == 'true'
+        run: |
+          git config user.name "job-digest-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add state/seen.json outputs/*.xlsx outputs/history.csv outputs/summary.json
+          git commit -m "Job digest $(date +%F)" || echo "nothing to commit"
+          git push
+
+      - name: Keep the Excel file as a downloadable run artifact
+        if: steps.guard.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: job-digest
+          path: outputs/*.xlsx
+          retention-days: 14
