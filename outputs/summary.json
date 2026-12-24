@@ -1,185 +1,185 @@
 {
- "date": "2026-12-23",
- "total": 63,
+ "date": "2026-12-24",
+ "total": 62,
  "stats": {
-  "raw": 488,
-  "irrelevant_title": 180,
+  "raw": 462,
+  "irrelevant_title": 173,
+  "not_entry_level": 156,
+  "not_full_time": 24,
   "already_sent_on_earlier_day": 15,
-  "not_full_time": 29,
-  "not_entry_level": 172,
-  "duplicates_merged": 29,
-  "english_friendly_24h": 63,
-  "final": 63,
+  "duplicates_merged": 32,
+  "english_friendly_24h": 62,
+  "final": 62,
   "needs_local_language_ref": 0
  },
- "english": 63,
+ "english": 62,
  "local_ref": 0,
  "country": "India",
- "strong": 15,
+ "strong": 17,
  "avg": 55,
  "by_cat": {
+  "Master Data Management": 10,
   "SAP Data Migration": 1,
-  "Master Data Management": 8,
-  "Data Analyst / BI": 40,
-  "SAP Consulting (other)": 10,
-  "SAP Integration": 3,
-  "SAP BODS / ETL": 1
+  "Data Analyst / BI": 37,
+  "SAP Consulting (other)": 12,
+  "SAP BODS / ETL": 1,
+  "SAP Integration": 1
  },
  "by_site": {
-  "LinkedIn": 35,
-  "Indeed": 32,
+  "LinkedIn": 45,
+  "Indeed": 20,
   "Glassdoor": 0
  },
  "top": [
   {
-   "score": 100,
-   "title": "Junior Data Migration Developer",
-   "company": "5100 Kyndryl Solutions Private Limited",
-   "loc": "KA, India",
-   "cat": "SAP Data Migration",
-   "lang": "English - no local language required",
-   "skills": "Data migration, ETL, SQL, Python, Data quality, Data cleansing, Cutover, Validation / reconciliation",
-   "url": "https://in.indeed.com/viewjob?jk=898a190d4806ec50"
-  },
-  {
-   "score": 95,
-   "title": "MDM Analyst",
-   "company": "RK HR Management",
-   "loc": "Ahmedabad, Gujarat, India",
+   "score": 98,
+   "title": "Sr. Associate - F&A - MDM 5B",
+   "company": "Genpact",
+   "loc": "MH, India",
    "cat": "Master Data Management",
    "lang": "English - no local language required",
-   "skills": "Master data, S/4HANA, SAP, SQL, Material master, Data quality, Data governance, Data integration",
-   "url": "https://www.linkedin.com/jobs/view/4504652171"
+   "skills": "Data migration, Master data, ETL, SAP, SQL, Power BI, Data quality, Data governance",
+   "url": "https://in.indeed.com/viewjob?jk=c307748a6afebc17"
   },
   {
-   "score": 89,
-   "title": "Analyst, BI, Reporting and Data Visualization 5B",
-   "company": "Genpact",
-   "loc": "KA, India",
+   "score": 97,
+   "title": "Workday Data Migration, Conversion and Mapping Analyst",
+   "company": "Sanofi",
+   "loc": "TS, India",
+   "cat": "SAP Data Migration",
+   "lang": "English - no local language required",
+   "skills": "Data migration, ETL, SQL, Python, Data quality, Data governance, Data cleansing, Cutover",
+   "url": "https://in.indeed.com/viewjob?jk=9bea7c91058d5167"
+  },
+  {
+   "score": 82,
+   "title": "Associate Analyst - Analytics",
+   "company": "Fidelity International",
+   "loc": "Gurgaon, Haryana, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "ETL, SAP, SQL, Python, Power BI, Data quality, Data governance, Data integration",
-   "url": "https://in.indeed.com/viewjob?jk=ef3e66f52706f9b6"
-  },
-  {
-   "score": 85,
-   "title": "SAP SD Consultant – S/4HANA Public Cloud",
-   "company": "Orogoo Services INC",
-   "loc": "UP, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP BODS, Data migration, S/4HANA, SAP, ECC, Cutover",
-   "url": "https://in.indeed.com/viewjob?jk=0603b5c4606527e8"
-  },
-  {
-   "score": 85,
-   "title": "SAP SD Consultant – S/4HANA Public Cloud",
-   "company": "TueSpot Solutions",
-   "loc": "UP, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP BODS, Data migration, S/4HANA, SAP, ECC, Cutover",
-   "url": "https://in.indeed.com/viewjob?jk=f48fd64c50d343e5"
+   "skills": "Data migration, ETL, SQL, Python, Power BI, Data governance, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4506140599"
   },
   {
    "score": 81,
-   "title": "Associate Lead Consultant - SAP Basis HANA Job",
-   "company": "YASH Technologies",
-   "loc": "Hyderabad, Telangana, India",
+   "title": "SAP Technical Consultant – Inventory Management (SAP MM)",
+   "company": "Lavangi IT Solution Pvt. Ltd",
+   "loc": "UP, India",
    "cat": "SAP Consulting (other)",
    "lang": "English - no local language required",
-   "skills": "Data migration, S/4HANA, SAP, IDoc, Python, Excel, Validation / reconciliation",
-   "url": "https://www.linkedin.com/jobs/view/4504478137"
+   "skills": "Data migration, Master data, S/4HANA, SAP, Material master, ABAP, IDoc, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=a722649c37ee9e50"
+  },
+  {
+   "score": 81,
+   "title": "Sap Materials Management Consultant",
+   "company": "NexInfo Solutions, Inc.",
+   "loc": "Chennai, Tamil Nadu, India",
+   "cat": "SAP Consulting (other)",
+   "lang": "English - no local language required",
+   "skills": "Data migration, Master data, LTMC / Migration Cockpit, SAP, LSMW, Material master, Data quality, Data governance",
+   "url": "https://www.linkedin.com/jobs/view/4504204882"
+  },
+  {
+   "score": 81,
+   "title": "Data Governance Engineer III",
+   "company": "Pearson",
+   "loc": "Chennai, Tamil Nadu, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "ETL, SQL, Python, Data quality, Data governance, Classification, Excel, Validation / reconciliation",
+   "url": "https://www.linkedin.com/jobs/view/4496933432"
   },
   {
    "score": 79,
-   "title": "Analyst - SAP CPI",
-   "company": "UPL Ltd",
-   "loc": "MH, India",
-   "cat": "SAP Integration",
+   "title": "Analytics Engineer I , Commercialization",
+   "company": "Bristol Myers Squibb",
+   "loc": "Hyderabad, Telangana, India",
+   "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "SAP BODS, S/4HANA, SAP, IDoc, ECC",
-   "url": "https://in.indeed.com/viewjob?jk=011815a28a2ae56b"
-  },
-  {
-   "score": 79,
-   "title": "Executive - SAP CPI",
-   "company": "UPL Ltd",
-   "loc": "MH, India",
-   "cat": "SAP Integration",
-   "lang": "English - no local language required",
-   "skills": "SAP BODS, S/4HANA, SAP, IDoc, ECC",
-   "url": "https://in.indeed.com/viewjob?jk=6a762a556f83b34d"
+   "skills": "ETL, SQL, Python, Power BI, Data quality, Data governance, Data cleansing, Excel",
+   "url": "https://www.linkedin.com/jobs/view/4504940814"
   },
   {
    "score": 78,
-   "title": "Master Data Analyst",
-   "company": "Rockwell Automation",
-   "loc": "Chunar, Uttar Pradesh, India",
-   "cat": "Master Data Management",
-   "lang": "English - no local language required",
-   "skills": "Master data, SAP, Material master",
-   "url": "https://www.linkedin.com/jobs/view/4497623963"
-  },
-  {
-   "score": 76,
-   "title": "Data Analyst",
-   "company": "Gowitek | Agentic AI + Digital Transformation Partner",
-   "loc": "Pune District, Maharashtra, India",
+   "title": "Data Engineer (Microsoft Fabric)",
+   "company": "Accelleron",
+   "loc": "Vadodara, Gujarat, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "ETL, SQL, Python, Power BI, Data quality, Data integration, Excel",
-   "url": "https://www.linkedin.com/jobs/view/4504667657"
+   "skills": "ETL, SAP, SQL, Python, Power BI, Data quality, Excel",
+   "url": "https://www.linkedin.com/jobs/view/4497271947"
   },
   {
    "score": 74,
-   "title": "SAP OTC Analyst",
-   "company": "Zimmer Biomet",
-   "loc": "KA, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "Master data, S/4HANA, SAP, IDoc, ECC, Cutover, Excel",
-   "url": "https://in.indeed.com/viewjob?jk=340ea6b5b3213102"
-  },
-  {
-   "score": 74,
-   "title": "Associate - Data Governance",
-   "company": "Macquarie Group",
-   "loc": "Gurugram, Haryana, India",
-   "cat": "Master Data Management",
-   "lang": "English - no local language required",
-   "skills": "SQL, Power BI, Data quality, Data governance, Excel",
-   "url": "https://www.linkedin.com/jobs/view/4503197077"
-  },
-  {
-   "score": 73,
-   "title": "Analyst Data Governance & Management",
-   "company": "American Express",
+   "title": "MIS Data Analyst / Data Management",
+   "company": "Malik Toyota",
    "loc": "HR, India",
-   "cat": "Master Data Management",
+   "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "SQL, Python, Data quality, Data governance, Data integration",
-   "url": "https://in.indeed.com/viewjob?jk=68eca8a1fc0a81d2"
+   "skills": "Master data, SQL, Python, Power BI, Data quality, Data governance, Excel, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=c7f9a6f108216507"
+  },
+  {
+   "score": 74,
+   "title": "Power BI Developer",
+   "company": "Milestone Technologies",
+   "loc": "TS, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "ETL, SQL, Python, Power BI, Data cleansing, Excel, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=4702dd8845d550ac"
   },
   {
    "score": 72,
-   "title": "Associate Data Engineer",
-   "company": "GitLab Inc",
-   "loc": "KA, India",
+   "title": "SAP TM Technical Consultant",
+   "company": "ArchLynk",
+   "loc": "Bangalore Urban, Karnataka, India",
+   "cat": "SAP Consulting (other)",
+   "lang": "English - no local language required",
+   "skills": "SAP BODS, S/4HANA, SAP, ABAP, IDoc",
+   "url": "https://www.linkedin.com/jobs/view/4504999259"
+  },
+  {
+   "score": 72,
+   "title": "Junior Data Analyst (SQL, Power BI) J131",
+   "company": "Jobaaj.com",
+   "loc": "Pune City, Maharashtra, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "ETL, SQL, Python, Data quality, Data governance, Classification",
-   "url": "https://in.indeed.com/viewjob?jk=b6be3968a8500f15"
+   "skills": "SQL, Python, Power BI, Data cleansing, Excel",
+   "url": "https://www.linkedin.com/jobs/view/4505210009"
+  },
+  {
+   "score": 72,
+   "title": "Specialist - F&A - MDM 4A",
+   "company": "Genpact",
+   "loc": "KA, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data, Data quality, Data governance, Data cleansing",
+   "url": "https://in.indeed.com/viewjob?jk=91b029bc70bc77bb"
   },
   {
    "score": 71,
-   "title": "AWS/ Python Data Engineer",
-   "company": "Infosys",
-   "loc": "Hyderabad, Telangana, India",
-   "cat": "Data Analyst / BI",
+   "title": "iLevel DM Analyst, GP Managed Data Services",
+   "company": "S&P Global",
+   "loc": "TS, India",
+   "cat": "SAP BODS / ETL",
    "lang": "English - no local language required",
-   "skills": "ETL, SQL, Python, Data quality, Validation / reconciliation",
-   "url": "https://www.linkedin.com/jobs/view/4504498880"
+   "skills": "SAP BODS, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=0945c5f98c6fec29"
+  },
+  {
+   "score": 71,
+   "title": "SAP Analyst",
+   "company": "Element Solutions Inc",
+   "loc": "KA, India",
+   "cat": "SAP Consulting (other)",
+   "lang": "English - no local language required",
+   "skills": "Data migration, S/4HANA, SAP, ABAP, ECC, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=cff39de505aa0289"
   }
  ]
 }
