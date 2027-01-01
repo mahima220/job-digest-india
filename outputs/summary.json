@@ -1,182 +1,183 @@
 {
- "date": "2026-12-31",
- "total": 16,
+ "date": "2027-01-01",
+ "total": 19,
  "stats": {
-  "raw": 208,
-  "irrelevant_title": 129,
-  "not_full_time": 11,
-  "duplicates_merged": 9,
-  "not_entry_level": 36,
-  "already_sent_on_earlier_day": 7,
-  "english_friendly_24h": 16,
-  "final": 16,
+  "raw": 169,
+  "already_sent_on_earlier_day": 11,
+  "irrelevant_title": 100,
+  "not_entry_level": 27,
+  "not_full_time": 10,
+  "duplicates_merged": 2,
+  "english_friendly_24h": 19,
+  "final": 19,
   "needs_local_language_ref": 0
  },
- "english": 16,
+ "english": 19,
  "local_ref": 0,
  "country": "India",
  "strong": 3,
- "avg": 49,
+ "avg": 45,
  "by_cat": {
-  "SAP BODS / ETL": 2,
-  "Data Analyst / BI": 6,
-  "SAP Consulting (other)": 8
+  "SAP Consulting (other)": 2,
+  "Master Data Management": 4,
+  "SAP BODS / ETL": 1,
+  "Data Analyst / BI": 12
  },
  "by_site": {
-  "LinkedIn": 7,
-  "Indeed": 10,
+  "LinkedIn": 13,
+  "Indeed": 6,
   "Glassdoor": 0
  },
  "top": [
   {
-   "score": 93,
-   "title": "SAP BODS Administrator Consultant",
-   "company": "Infosys",
-   "loc": "MH, India",
-   "cat": "SAP BODS / ETL",
-   "lang": "English - no local language required",
-   "skills": "SAP BODS, Data migration, ETL, SAP, Data integration",
-   "url": "https://in.indeed.com/viewjob?jk=c98ff82e6f0e5209"
-  },
-  {
-   "score": 92,
-   "title": "Data Analyst, Structured Data Services, APAC",
-   "company": "Arete Event Staffing Firm",
-   "loc": "TS, India",
-   "cat": "SAP BODS / ETL",
-   "lang": "English - no local language required",
-   "skills": "SAP BODS, ETL, Python, Data cleansing, Classification, Excel",
-   "url": "https://in.indeed.com/viewjob?jk=e0bcb6cdc4f26234"
-  },
-  {
-   "score": 70,
-   "title": "Power BI Developer",
-   "company": "Knoventrix Technologies",
-   "loc": "MH, India",
-   "cat": "Data Analyst / BI",
-   "lang": "English - no local language required",
-   "skills": "ETL, SQL, Python, Power BI, Excel, Validation / reconciliation",
-   "url": "https://in.indeed.com/viewjob?jk=3fd2a1b6c6134456"
-  },
-  {
-   "score": 53,
-   "title": "DATA ANALYST FACULTY",
-   "company": "Saferionx LLP",
-   "loc": "KL, India",
-   "cat": "Data Analyst / BI",
-   "lang": "English - no local language required",
-   "skills": "SQL, Python, Power BI, Data cleansing, Excel",
-   "url": "https://in.indeed.com/viewjob?jk=dbb0a9304e58db10"
-  },
-  {
-   "score": 50,
-   "title": "SAP Technical Consultant",
-   "company": "Private comp",
-   "loc": "MP, India",
+   "score": 78,
+   "title": "SAP PP Consultant",
+   "company": "Epnovate Technology Pvt. Ltd.",
+   "loc": "GJ, India",
    "cat": "SAP Consulting (other)",
    "lang": "English - no local language required",
-   "skills": "SAP, SQL",
-   "url": "https://in.indeed.com/viewjob?jk=64c7e361a69fc99f"
+   "skills": "Master data, S/4HANA, SAP, Material master, ABAP, ECC, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=6f76a58ed91bdda7"
   },
   {
-   "score": 48,
-   "title": "SAP FSM Consultant",
-   "company": "Infosys",
-   "loc": "TS, India",
+   "score": 73,
+   "title": "Package Specialist-SAP HANA Master Data Governance",
+   "company": "IBM",
+   "loc": "Bengaluru, Karnataka, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data, SAP, Data governance",
+   "url": "https://www.linkedin.com/jobs/view/4476410230"
+  },
+  {
+   "score": 71,
+   "title": "SAP FICO Consultant",
+   "company": "Epnovate Technology Pvt. Ltd.",
+   "loc": "GJ, India",
    "cat": "SAP Consulting (other)",
    "lang": "English - no local language required",
-   "skills": "SAP, ECC",
-   "url": "https://in.indeed.com/viewjob?jk=bc05cebd12dd591e"
+   "skills": "Master data, S/4HANA, SAP, ABAP, ECC, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=7f271e9b521410b3"
   },
   {
-   "score": 48,
-   "title": "Power BI Admin",
+   "score": 54,
+   "title": "Consultant - MDG Functional",
+   "company": "Bunge",
+   "loc": "Sahibzada Ajit Singh Nagar, Punjab, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data",
+   "url": "https://www.linkedin.com/jobs/view/4501341205"
+  },
+  {
+   "score": 54,
+   "title": "Reltio MDM Developer",
    "company": "Infosys",
+   "loc": "Hyderabad, Telangana, India",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Master data",
+   "url": "https://www.linkedin.com/jobs/view/4506759390"
+  },
+  {
+   "score": 52,
+   "title": "Data Engineer - Data Scraping & ETL Pipelines",
+   "company": "UDaaann IT Solutions",
+   "loc": "Vadodara, Gujarat, India",
+   "cat": "SAP BODS / ETL",
+   "lang": "English - no local language required",
+   "skills": "ETL",
+   "url": "https://www.linkedin.com/jobs/view/4507865179"
+  },
+  {
+   "score": 49,
+   "title": "Strategy & Business Intelligence - Associate/Senior Associate",
+   "company": "JPMorganChase",
    "loc": "KA, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "SQL, Power BI",
-   "url": "https://in.indeed.com/viewjob?jk=dbc0052bf46c9be8"
+   "skills": "SQL, Python",
+   "url": "https://in.indeed.com/viewjob?jk=e7e32ce2b632e97c"
+  },
+  {
+   "score": 45,
+   "title": "Data Analyst – Financial Markets, Data Quality & Generative AI",
+   "company": "Synechron",
+   "loc": "Mumbai Metropolitan Region",
+   "cat": "Master Data Management",
+   "lang": "English - no local language required",
+   "skills": "Data quality",
+   "url": "https://www.linkedin.com/jobs/view/4498706721"
   },
   {
    "score": 44,
-   "title": "Junior SAP Consultant - Transportation Management",
-   "company": "LOMANSYS",
-   "loc": "Pune Division, Maharashtra, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4505726563"
-  },
-  {
-   "score": 40,
-   "title": "Business Operations & Data Analyst (Non-IT / E-commerce)",
-   "company": "UsedBookR.com",
-   "loc": "TN, India",
+   "title": "Data Analyst",
+   "company": "Swarrnim infra",
+   "loc": "GJ, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "Data cleansing, Excel",
-   "url": "https://in.indeed.com/viewjob?jk=92e74a2e21ca7a33"
+   "skills": "SQL, Power BI, Excel",
+   "url": "https://in.indeed.com/viewjob?jk=2fe3198c028b06ed"
   },
   {
-   "score": 37,
-   "title": "Executive - SAP OTC",
-   "company": "UPL",
-   "loc": "Pune Division, Maharashtra, India",
-   "cat": "SAP Consulting (other)",
+   "score": 42,
+   "title": "India Branch - Regulatory Reporting Market Operations Analyst",
+   "company": "JPMorganChase",
+   "loc": "MH, India",
+   "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4498700919"
+   "skills": "Data quality, Validation / reconciliation",
+   "url": "https://in.indeed.com/viewjob?jk=65a8fb187442ceba"
   },
   {
-   "score": 37,
-   "title": "SAP Order to Cash Analyst",
-   "company": "Advanced Energy",
-   "loc": "Pune/Pimpri-Chinchwad Area",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4492133981"
-  },
-  {
-   "score": 37,
-   "title": "SAP SD Consultant",
-   "company": "inflexion - SAP Gold Partner",
-   "loc": "Bengaluru, Karnataka, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4505754221"
-  },
-  {
-   "score": 37,
-   "title": "Package Consultant-SAP HANA Basis",
-   "company": "IBM",
-   "loc": "Bhubaneswar, Odisha, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4488504563"
-  },
-  {
-   "score": 37,
-   "title": "Functional Analyst SAP Basis",
-   "company": "ABB",
-   "loc": "Bengaluru East, Karnataka, India",
-   "cat": "SAP Consulting (other)",
-   "lang": "English - no local language required",
-   "skills": "SAP",
-   "url": "https://www.linkedin.com/jobs/view/4507390441"
-  },
-  {
-   "score": 34,
-   "title": "MIS Executive",
-   "company": "IMTS INSTITUTE",
-   "loc": "UP, India",
+   "score": 38,
+   "title": "Data Analyst & Support",
+   "company": "Kyzer Software",
+   "loc": "MH, India",
    "cat": "Data Analyst / BI",
    "lang": "English - no local language required",
    "skills": "Excel, Validation / reconciliation",
-   "url": "https://in.indeed.com/viewjob?jk=db0dd41649a1a496"
+   "url": "https://in.indeed.com/viewjob?jk=df54a01fa7908858"
+  },
+  {
+   "score": 37,
+   "title": "Associate Analyst – Advanced Analytics, GIC SC Analytics",
+   "company": "General Mills",
+   "loc": "Mumbai Metropolitan Region",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "",
+   "url": "https://www.linkedin.com/jobs/view/4492173492"
+  },
+  {
+   "score": 30,
+   "title": "Specialist-Risk Analytics",
+   "company": "Ujjivan Small Finance Bank",
+   "loc": "Bengaluru, Karnataka, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "",
+   "url": "https://www.linkedin.com/jobs/view/4506777161"
+  },
+  {
+   "score": 30,
+   "title": "Data Analyst",
+   "company": "LeadSquared",
+   "loc": "Bengaluru, Karnataka, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "",
+   "url": "https://www.linkedin.com/jobs/view/4501355369"
+  },
+  {
+   "score": 30,
+   "title": "Marketing Data Analyst",
+   "company": "Qualys",
+   "loc": "Pune Division, Maharashtra, India",
+   "cat": "Data Analyst / BI",
+   "lang": "English - no local language required",
+   "skills": "",
+   "url": "https://www.linkedin.com/jobs/view/4467853117"
   }
  ]
 }
